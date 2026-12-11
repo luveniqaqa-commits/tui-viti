@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luveniqaqa-commits.github.io/tui-viti/sitemap.xml
